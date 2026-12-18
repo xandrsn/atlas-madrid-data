@@ -1,0 +1,33 @@
+{
+  "note": "Mapas de v2 (escala 1:1: metros locales, Mercator escalado por cos(lat0) = public/js/geo.js). dir = carpeta de datos de v1 dentro de data/; boundary = poligono del limite (anillos lon/lat); extent = bbox lon/lat [oeste, sur, este, norte]; margin = metros horneados mas alla del limite; limit.pad = el limite jugable se separa pad m hacia fuera del poligono; limit.wall = altura del muro horneado (0 = sin muro; en el mar no se pone: el agua ya es el borde); limit.warn = metros antes del borde en que sale el aviso. levelRoads = nivelar el terreno bajo las calles a nivel (idea de v1 roadlevel.js). Arranque: ?map=<id>&spawn=<nombre de data/zones/<id>.json>",
+  "default": "madrid",
+  "enabled": [
+    "madrid"
+  ],
+  "maps": {
+    "madrid": {
+      "name": "Madrid (M-30 + Madring)",
+      "dir": "madrid",
+      "origin": {
+        "lat": 40.4377,
+        "lon": -3.694
+      },
+      "extent": [
+        -3.7507182,
+        40.3816322,
+        -3.6075,
+        40.4857389
+      ],
+      "vexag": 3,
+      "riverW": 30,
+      "boundary": "madrid/boundary.json",
+      "margin": 256,
+      "limit": {
+        "pad": 70,
+        "wall": 0,
+        "warn": 60
+      },
+      "levelRoads": true
+    }
+  }
+}
